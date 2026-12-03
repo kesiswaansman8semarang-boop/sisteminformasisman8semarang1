@@ -1,5 +1,4 @@
 <!DOCTYPE html>
-# sisteminformasisman8semarang1
 <html lang="id">
 <head>
   <meta charset="UTF-8" />
