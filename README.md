@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 # sisteminformasisman8semarang1
 <html lang="id">
 <head>
