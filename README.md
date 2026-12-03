@@ -1,4 +1,4 @@
-#sisteminformasisman8semarang1
+# sistem informasi sman8 semarang1
 <!DOCTYPE html>
 <html lang="id">
 <head>
